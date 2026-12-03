@@ -13,6 +13,7 @@ The platform bills each tenant for its subscription with a proper GST tax invoic
 ## Scope
 
 - Platform settings (data, not code): `PlatformBillingSettings` singleton (no tenant): seller legal name, GSTIN, address, state code, SAC and GST rate (entered by the platform admin; no value in code), invoice prefix and financial-year rule, bank and UPI details, default grace days, reminder lead days, gateway selection default. Edited in the console. Seller GSTIN validated with `isValidGstin`. Invoice numbers come from a `PlatformInvoiceSequence` (prefix, fyCode, next) taken with `SELECT ... FOR UPDATE`, same shape as `documentNumberService`, never `count()`.
+- Billing intervals and prices (data, not code): `PlanPrice` rows per plan (`interval MONTHLY | HALF_YEARLY | YEARLY`, `price Decimal`, `isActive`), entered by the platform admin in the console; a plan offers whichever intervals have an active price. `Subscription.billingInterval` picks one; `negotiatedPrice` overrides the price for that interval. The sweep raises the next invoice when `currentPeriodEnd` is reached and advances the period by the interval. `Plan.setupFee Decimal?` (with a per-subscription override) is billed once, as a separate line on the first invoice, flagged `setupFeeBilled` so it never repeats. Remove `priceInrMonthly` values from `PLAN_TIERS` in `packages/shared/src/features.ts` (prices ship as null; migrate the existing column into a MONTHLY `PlanPrice`).
 - Collection mode per subscription (`Subscription.collectionMode MANUAL | GATEWAY`, default `MANUAL`), set by a platform admin; `graceDaysOverride Int?` per subscription, `Plan.graceDays Int?` per plan, falling back to the platform setting.
 - Tax invoice: `SubscriptionInvoice` gains `invoiceNo`, seller and buyer snapshots (name, GSTIN, address, state code), `taxableValue`, `cgst/sgst/igst`, `total`, `amountPaid`, `sacCode`, `pdfKey?`. Split follows `gst.calc.ts` conventions: seller state code against the tenant's place-of-supply state; intra-state CGST+SGST, otherwise IGST; tenant without GSTIN is B2C. `amount` becomes the taxable value of the plan or negotiated price. Number is assigned at issue and immutable; correction is a credit note path (void plus re-issue), never delete. E-invoice stays out unless the seller crosses the threshold (later via the existing `EInvoiceProvider`).
 - PDF via the existing PDF helpers (as `msme-claims.pdf.ts`); email to the owner through `utils/mailer.ts`, with a retry-safe job; `emailedAt` recorded.
@@ -28,14 +29,15 @@ The platform bills each tenant for its subscription with a proper GST tax invoic
 | -------------------------------------------- | ------------------------------------- | --------------------------------- | --------------------------------- |
 | Seller identity, SAC, rate, prefix, bank/UPI | platform settings                     | empty (issuing blocked until set) | Console > Billing settings        |
 | Collection mode                              | per subscription                      | `MANUAL`                          | Console tenant subscription form  |
-| Grace days                                   | platform, plan, subscription override | 7                                 | Console (settings, plans, tenant) |
-| Trial days                                   | existing `TRIAL_DAYS`                 | 14                                | Console (move to setting)         |
-| Warning lead days                            | list                                  | 3, 0                              | Console settings                  |
+| Grace days                                   | platform, plan, subscription override | empty (admin enters)              | Console (settings, plans, tenant) |
+| Trial days                                   | setting (replaces `TRIAL_DAYS`)       | empty (no trial until set)        | Console (move to setting)         |
+| Warning lead days                            | list                                  | empty (admin enters)              |
+| Plan prices per interval, setup fee          | `PlanPrice`, `Plan.setupFee`          | empty (admin enters)              | Console > Plans                   | Console settings |
 | Gateway keys                                 | env or encrypted                      | none                              | Env, console settings             |
 
 ## Out of scope
 
-Proration, annual plans and upgrade credits (follow-up), e-invoice, multi-currency, dunning beyond the warning emails.
+Proration and upgrade credits on a mid-period interval or plan change (follow-up), e-invoice, multi-currency, dunning beyond the warning emails.
 
 ## Data model and API
 
