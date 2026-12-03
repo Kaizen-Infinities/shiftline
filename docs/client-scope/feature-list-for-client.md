@@ -1,6 +1,6 @@
 # What your Shiftline account includes
 
-Shiftline is one system for your stock, buying, selling, billing, accounts and reminders. You set your own prices, rates, taxes and reminder timings. Nothing is fixed for you. It works in the browser, and your staff get their own logins with access you control.
+Shiftline is one system for your stock, buying, selling, billing, discounts and reminders. You set your own prices, rates, taxes and reminder timings. Nothing is fixed for you. It works in the browser, and your staff get their own logins with access you control.
 
 ## Inventory
 
@@ -23,9 +23,6 @@ Shiftline is one system for your stock, buying, selling, billing, accounts and r
 - Return goods to a supplier with a debit note.
 - Record expenses and approve them before they count.
 - See what you owe each supplier, by age of the bill, and pay them.
-- Track small-supplier payment deadlines so you pay on time.
-- Record tax deducted at source on supplier payments.
-- Match your purchase bills against the GST credit shown on the portal.
 
 ## Sales
 
@@ -48,7 +45,6 @@ Shiftline is one system for your stock, buying, selling, billing, accounts and r
 - Set a credit limit, credit days and interest on overdue payments for each customer.
 - See what each customer owes you, by age of the bill, and a full statement for any customer.
 - Record receipts, either on account or against particular invoices.
-- See a list of cheques due for deposit.
 - Load your customers from a spreadsheet.
 - Set special rates for a customer or customer type (see Discounts).
 
@@ -70,11 +66,10 @@ Shiftline is one system for your stock, buying, selling, billing, accounts and r
 - Item GST rates and HSN codes come from your item list, and you can change them per line.
 - Every branch gets its own invoice numbers for each financial year. You set the prefix and format.
 - Credit notes and debit notes are raised automatically from returns.
-- Raise e-invoices with the QR code, and e-way bills with transporter details, extension and cancellation.
 - Reverse charge purchases and tax collected at source are handled.
 - Shiftline picks the right document for each sale: tax invoice, bill of supply, or a combination. (ready before you go live)
 
-**What we need from you:** For e-invoices and e-way bills to go straight to the government portal, you sign up with an authorised GST service provider. We help you with this. GST returns are prepared in Shiftline and filed on the GST portal.
+If your business must raise e-invoices or e-way bills, see "GST returns and e-documents" under Optional extras.
 
 ## Discounts
 
@@ -86,13 +81,10 @@ Shiftline is one system for your stock, buying, selling, billing, accounts and r
 
 ## Also included
 
-- **Accounting:** chart of accounts, journal, payment, receipt and contra entries, day book, cash book, bank book, profit and loss, balance sheet, trial balance and cash flow. Books are never deleted. Mistakes are reversed, so the trail stays clean.
-- **Bank and cash:** import bank statements, match them to your entries, track cheques and petty cash.
-- **GST returns preparation:** GSTR-1, GSTR-3B, GSTR-2B matching and the annual return are prepared from your books, with a second person approving before you file.
-- **Reports:** sales, purchase, inventory, receivables and payables, with export to spreadsheet. Export to Tally for your accountant.
+- **Reports:** sales, purchase, inventory, customer dues and supplier dues, with export to spreadsheet.
 - **Users and permissions:** invite your staff by link, give each person a role, and choose exactly what they can see and do. Every change is recorded with who made it and when.
-- **Importing your existing data:** customers, suppliers, products, raw materials, opening balances and opening stock, with a check before anything is saved.
-- **Guided setup:** a step-by-step start for your company, GST details, branches, bank accounts and team. It adds a starter list of items such as bottles, jars and cans, so you only fill in your own prices and rates. (ready before you go live)
+- **Importing your existing data:** customers, suppliers, products, raw materials and opening stock, with a check before anything is saved. (ready before you go live)
+- **Guided setup:** a step-by-step start for your company, GST details, branches and team. It adds a starter list of items such as bottles, jars and cans, so you only fill in your own prices and rates. (ready before you go live)
 
 ## Recommended for your business
 
@@ -100,6 +92,8 @@ We recommend tracking a batch number, manufacture date and best-before date on e
 
 ## Optional extras
 
+- **Accounting:** full books (ledgers, cash and bank books, profit and loss, balance sheet), bank reconciliation, petty cash and export to Tally.
+- **GST returns and e-documents:** GSTR-1, GSTR-3B and GSTR-2B matching prepared from your sales and purchases; e-invoices and e-way bills sent to the government portal.
 - **Field sales app:** your sales team records visits, orders and collections from a phone.
 - **Production planning:** plan machines, production orders, shifts and output.
 - **Payroll:** attendance, salaries, PF, ESI and other statutory dues.
