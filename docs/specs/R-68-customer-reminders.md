@@ -17,7 +17,7 @@ This is the lean R-25 (dunning): one message per invoice per threshold from exis
 ## Scope
 
 - Feature key `reminders` (plan / `FeatureFlagOverride`); off means no sweep, no screens.
-- Reminder types, each enabled per tenant: `PAYMENT_DUE` (lead days before due), `PAYMENT_OVERDUE` (list of thresholds, e.g. 1, 7, 15 days, plus a repeat interval after the last), `REFILL_DUE` (last delivery + customer frequency, lead days), `SERVICE_DUE` (`CustomerServiceSchedule`), `CONTAINER_OUT` (R-66, N days).
+- Reminder types, each enabled per tenant: `PAYMENT_DUE` (lead days before due), `PAYMENT_OVERDUE` (tenant-entered list of thresholds in days, plus an optional repeat interval after the last), `REFILL_DUE` (last delivery + customer frequency, lead days), `SERVICE_DUE` (`CustomerServiceSchedule`), `CONTAINER_OUT` (R-66, N days).
 - Channel priority: an ordered list chosen from channels the tenant has connected; the engine tries the next on failure and skips unconnected ones. Nothing connected: rows stay `DUE` and appear in the in-app call list (Mark called / Dismiss with note).
 - Templates: `ReminderTemplate` per type and channel with variables (`{customerName}`, `{amount}`, `{invoiceNo}`, `{dueDate}`, `{companyName}`, ...) validated against a per-type whitelist; editable in Settings; SMS reuses `SmsTemplate` for the DLT id. Industry templates (R-70) seed defaults, saved inactive until a DLT id exists.
 - Per-customer: `reminderOptOut` (and per-channel flags) and `reminderFrequencyDays` override (minimum days between reminders of a type); opted-out customers appear on the call list marked "do not message".
@@ -29,16 +29,16 @@ This is the lean R-25 (dunning): one message per invoice per threshold from exis
 | Setting                          | Type                        | Default                       | Where edited                                |
 | -------------------------------- | --------------------------- | ----------------------------- | ------------------------------------------- |
 | Reminders enabled                | feature key                 | off                           | Plan / console; onboarding step "Reminders" |
-| Types enabled                    | set                         | PAYMENT_OVERDUE only          | Onboarding, Settings > Reminders            |
-| Lead days (due, refill, service) | int per type                | 2                             | Settings                                    |
-| Overdue thresholds               | int list                    | 1, 7, 15                      | Settings                                    |
-| Repeat interval                  | days                        | 7, max 3 repeats              | Settings                                    |
-| Quiet hours                      | time window, tenant tz      | 21:00-08:00                   | Settings                                    |
-| Channel priority                 | ordered subset of connected | WhatsApp, SMS, email          | Onboarding, Settings                        |
+| Types enabled                    | set                         | none                          | Onboarding, Settings > Reminders            |
+| Lead days (due, refill, service) | int per type                | empty (tenant enters)         | Settings                                    |
+| Overdue thresholds               | int list                    | empty (tenant enters)         | Settings                                    |
+| Repeat interval                  | days                        | empty (no repeats)            | Settings                                    |
+| Quiet hours                      | time window, tenant tz      | empty (tenant enters)         | Settings                                    |
+| Channel priority                 | ordered subset of connected | none (tenant orders them)     | Onboarding, Settings                        |
 | Templates                        | text with variables         | industry template or built-in | Settings                                    |
 | Customer opt-out / frequency     | customer fields             | off / none                    | Customer form                               |
 
-Stored in tenant-scoped `ReminderSettings` (provisioning creates defaults).
+Stored in tenant-scoped `ReminderSettings`. No business value ships as a default: a reminder type cannot be enabled until the tenant has entered its timings (validation rejects it), and with no channel ordered, due reminders go to the in-app call list.
 
 ## Out of scope
 
