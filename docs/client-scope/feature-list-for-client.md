@@ -12,7 +12,7 @@ Shiftline covers the seven areas you asked for: inventory, purchase, sales, cust
 - Keep a separate record of scrap and rejected goods.
 - See the closing stock for any day and the value of your stock.
 - Load your opening stock from a spreadsheet.
-- Mark jars and cans as returnable. See how many each customer is holding and how much deposit you hold for them. Record returns, and bill customers for jars not returned after the days you choose. (ready before you go live)
+- Mark jars and cans as returnable. See how many each customer is holding and how much deposit you hold for them. Record returns, and bill customers for jars not returned after the days you choose.
 
 ## Purchase
 
@@ -35,7 +35,7 @@ Shiftline covers the seven areas you asked for: inventory, purchase, sales, cust
 - Create dispatch notes for deliveries, and keep customer delivery schedules.
 - Print or download invoices as PDF.
 - See sales reports by date, customer and status, and a home screen with trends and top products.
-- Stop a customer who is over their credit limit when you raise an invoice or dispatch, not only when you take an order. (ready before you go live)
+- Stop a customer who is over their credit limit when you raise an invoice or dispatch, not only when you take an order.
 
 ## Customers
 
@@ -51,9 +51,9 @@ Shiftline covers the seven areas you asked for: inventory, purchase, sales, cust
 - Overdue and ageing lists show you who to call about payment.
 - Get alerts inside the app, and nudges for GST and tax due dates.
 - Send quotations, invoices and orders by WhatsApp or email straight from the document.
-- Automatic reminders for payment due, payment overdue, refill due and jars not returned. You choose which ones to use and the timings. (ready before you go live)
-- Choose the order of channels (SMS, WhatsApp, email) and edit the wording of each message. (ready before you go live)
-- Set quiet hours, switch reminders off for any customer, and set how often a customer may be reminded. A log shows what was sent. (ready before you go live)
+- Automatic reminders for payment due, payment overdue, refill due and jars not returned. You choose which ones to use and the timings.
+- Choose the order of channels (SMS, WhatsApp, email) and edit the wording of each message.
+- Set quiet hours, switch reminders off for any customer, and set how often a customer may be reminded. A log shows what was sent.
 
 **What we need from you:** To send reminders by WhatsApp, SMS or email, you connect your own WhatsApp Business, SMS and email accounts. We help you set this up. Until then, reminders show as a daily call list for your staff.
 
@@ -65,7 +65,7 @@ Shiftline covers the seven areas you asked for: inventory, purchase, sales, cust
 - Every branch gets its own invoice numbers for each financial year. You set the prefix and format.
 - Credit notes and debit notes are raised automatically from returns.
 - Reverse charge purchases and tax collected at source are handled.
-- Shiftline picks the right document for each sale: tax invoice, bill of supply, or a combination. (ready before you go live)
+- Shiftline picks the right document for each sale: tax invoice, bill of supply, or a combination.
 
 ## Discounts
 
