@@ -1,6 +1,6 @@
 # What your Shiftline account includes
 
-Shiftline is one system for your stock, buying, selling, billing, discounts and reminders. You set your own prices, rates, taxes and reminder timings. Nothing is fixed for you. It works in the browser, and your staff get their own logins with access you control.
+Shiftline covers the seven areas you asked for: inventory, purchase, sales, customers, reminders, invoicing with and without GST, and discounts. You set your own prices, rates, taxes and reminder timings. Nothing is fixed for you. It works in the browser, and your staff get their own logins with access you control.
 
 ## Inventory
 
@@ -34,7 +34,6 @@ Shiftline is one system for your stock, buying, selling, billing, discounts and 
 - Cancel an invoice and stock and accounts are corrected automatically.
 - Create dispatch notes for deliveries, and keep customer delivery schedules.
 - Print or download invoices as PDF.
-- Export and foreign-currency invoices are supported.
 - See sales reports by date, customer and status, and a home screen with trends and top products.
 - Stop a customer who is over their credit limit when you raise an invoice or dispatch, not only when you take an order. (ready before you go live)
 
@@ -69,8 +68,6 @@ Shiftline is one system for your stock, buying, selling, billing, discounts and 
 - Reverse charge purchases and tax collected at source are handled.
 - Shiftline picks the right document for each sale: tax invoice, bill of supply, or a combination. (ready before you go live)
 
-If your business must raise e-invoices or e-way bills, see "GST returns and e-documents" under Optional extras.
-
 ## Discounts
 
 - Give a discount on any invoice line, on the whole invoice, or on a quotation or order, as a percentage or a fixed amount.
@@ -78,22 +75,3 @@ If your business must raise e-invoices or e-way bills, see "GST returns and e-do
 - Set a different rate for each customer grade.
 - Set price lists, with rates that start and end on dates and can depend on quantity, for a customer or a customer type. Shiftline picks the right rate when you bill, and you can still change it on the line. (ready before you go live)
 - Run schemes such as "buy 10, get 1 free" or "discount for bigger quantities". You choose who they apply to and for how long. (ready before you go live)
-
-## Also included
-
-- **Reports:** sales, purchase, inventory, customer dues and supplier dues, with export to spreadsheet.
-- **Users and permissions:** invite your staff by link, give each person a role, and choose exactly what they can see and do. Every change is recorded with who made it and when.
-- **Importing your existing data:** customers, suppliers, products, raw materials and opening stock, with a check before anything is saved. (ready before you go live)
-- **Guided setup:** a step-by-step start for your company, GST details, branches and team. It adds a starter list of items such as bottles, jars and cans, so you only fill in your own prices and rates. (ready before you go live)
-
-## Recommended for your business
-
-We recommend tracking a batch number, manufacture date and best-before date on every batch. They print on invoices, and Shiftline warns you about batches nearing expiry. Packaged water labelling needs this. We can discuss adding it for you.
-
-## Optional extras
-
-- **Accounting:** full books (ledgers, cash and bank books, profit and loss, balance sheet), bank reconciliation, petty cash and export to Tally.
-- **GST returns and e-documents:** GSTR-1, GSTR-3B and GSTR-2B matching prepared from your sales and purchases; e-invoices and e-way bills sent to the government portal.
-- **Field sales app:** your sales team records visits, orders and collections from a phone.
-- **Production planning:** plan machines, production orders, shifts and output.
-- **Payroll:** attendance, salaries, PF, ESI and other statutory dues.
