@@ -45,7 +45,6 @@ Shiftline covers the seven areas you asked for: inventory, purchase, sales, cust
 - See what each customer owes you, by age of the bill, and a full statement for any customer.
 - Record receipts, either on account or against particular invoices.
 - Load your customers from a spreadsheet.
-- Set special rates for a customer or customer type (see Discounts).
 
 ## Reminders
 
@@ -73,5 +72,3 @@ Shiftline covers the seven areas you asked for: inventory, purchase, sales, cust
 - Give a discount on any invoice line, on the whole invoice, or on a quotation or order, as a percentage or a fixed amount.
 - Get purchase discounts from suppliers on orders and bills.
 - Set a different rate for each customer grade.
-- Set price lists, with rates that start and end on dates and can depend on quantity, for a customer or a customer type. Shiftline picks the right rate when you bill, and you can still change it on the line. (ready before you go live)
-- Run schemes such as "buy 10, get 1 free" or "discount for bigger quantities". You choose who they apply to and for how long. (ready before you go live)
